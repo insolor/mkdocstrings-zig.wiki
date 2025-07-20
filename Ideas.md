@@ -2,6 +2,7 @@ TODO:
 - [x] Functions - more or less ready
 - [ ] Constants - needs to be added to the template
 - [ ] Constant structures - needs to be added to the template
+- [ ] Publish to pypi.org
 
 Larger:
 - [ ] Support of type functions:
