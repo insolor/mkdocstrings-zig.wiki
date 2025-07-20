@@ -2,6 +2,7 @@ TODO:
 - [x] Functions
 - [x] Constants
 - [x] Constant structures
+- [ ] Support of parsing folders
 - [ ] Publish to pypi.org
 - [ ] Publish example zig project docs as github pages
 
