@@ -3,6 +3,7 @@ TODO:
 - [ ] Constants - needs to be added to the template
 - [ ] Constant structures - needs to be added to the template
 - [ ] Publish to pypi.org
+- [ ] Publish example zig project docs as github pages
 
 Larger:
 - [ ] Support of type functions:
