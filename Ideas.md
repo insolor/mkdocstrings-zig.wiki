@@ -1,7 +1,7 @@
 TODO:
-- [x] Functions - more or less ready
-- [ ] Constants - needs to be added to the template
-- [ ] Constant structures - needs to be added to the template
+- [x] Functions
+- [x] Constants
+- [x] Constant structures
 - [ ] Publish to pypi.org
 - [ ] Publish example zig project docs as github pages
 
