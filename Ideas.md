@@ -14,4 +14,4 @@ Larger:
 
 Big:
 - Create mkdocs version of [zig stdlib](https://ziglang.org/documentation/master/std/)
-- Use external full-fetched parser for zig language
+- Use external full-fledged parser for zig language
